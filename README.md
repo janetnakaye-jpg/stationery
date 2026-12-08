@@ -1,1 +1,1 @@
-https://janetnakaye-star.dithub.io/Advert/NAKAYE JANET GRACE-Website/index.html
+https://janetnakaye-star.github.io/Advert/NAKAYE JANET GRACE-Website/index.html
