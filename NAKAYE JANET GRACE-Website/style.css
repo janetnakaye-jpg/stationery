@@ -1,0 +1,184 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.about-page {
+  background-image: url('images/about.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.booking-page {
+  background-image: url('images/booking.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.contact-page {
+  background-image: url('images/contact.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.home-page {
+  background-image: url('images/welcome.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.products-page {
+  background-image: url('images/products.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+.register-page {
+  background-image: url('images/register.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+header {
+  background: #90b1eb;
+  color: rgb(208, 240, 94);
+  padding: 5px;
+  text-align: center;
+
+}
+.logo-container {
+  display: flex;
+  width: 100%;
+  padding: 5px;
+  align-items: center;
+  margin-right: auto;
+  gap: 20px;
+  
+}
+.logo-container img{
+  width: 140px;
+  height: auto;
+  border-radius: 10px;
+}
+.container {
+  color: rgb(241, 232, 104);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  display: inline-block;
+}
+
+nav a:hover {
+  color: orange;
+}
+
+.janet {
+  color: rgb(233, 241, 108);
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.section {
+  padding: 35px;
+  max-width: 1000px;
+  margin: auto;
+}
+.section h2{
+  text-align: center;
+  font-size: 24px;
+  border-radius: 30px;
+  color:#ffffff;
+  padding:20px;
+  text-transform: uppercase;
+}
+.section p {
+  background:#fff8e6;
+  font-size: 17px;
+  text-align:left;
+  padding: 15px;
+  color: #333;
+}
+.mm{
+  display: flex;
+  gap: 20px;justify-content: center;
+  margin: 20px;
+  flex-wrap: wrap;
+}
+.mm img{
+  width: 320px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  border: 4px solid #ff9900;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+.mm img:hover{
+  transform:scale(1.05);
+  border-color: #1a2a6c;
+}
+
+.button, button {
+  background: orange;
+  color: #172b4d;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px #ddd;
+}
+
+input, textarea, select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0 18px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+footer {
+  background: #172b4d;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  }
+
+
+@media(max-width: 650px) {
+  .products {
+    grid-template-columns: 1fr;
+  }
+
+  nav a {
+    margin: 5px;
+  }
+
+  .section {
+    padding: 20px;
+  }
+}

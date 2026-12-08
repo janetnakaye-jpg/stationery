@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Janet Stationery Center</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body class="booking-page">
+<header>
+    <div class="logo-container">
+  <img src="images/logo.jpg" alt="janet stationery center logo">
+  <h1>JANET STATIONERY CENTER</h1>
+  <p> Located in Nansana Town, Opp.Nasana market</p>
+  </div>
+  
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+        <a href="booking.html">Booking</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <h2>Book Your Stationery</h2>
+    <p>Fill in the form below to request stationery items.</p>
+
+    <form id="booking-form" class="site-form">
+
+        <label for="booking-name">Customer's Full Name:</label>
+        <input type="text" id="booking-name" required>
+
+        <label for="booking-phone">Phone Number:</label>
+        <input type="tel" id="booking-phone" required>
+
+        <label for="booking-items">Stationery Items Required:</label>
+        <textarea id="booking-items" rows="4"
+        placeholder="Example: 5 books, 3 pens and 2 pencils"
+        required></textarea>
+
+        <label for="booking-quantity">Total Quantity:</label>
+        <input type="number" id="booking-quantity"
+        min="1" required>
+
+        <label for="booking-date">Collection Date:</label>
+        <input type="date" id="booking-date" required>
+
+        <label for="booking-notes">Additional Information:</label>
+        <textarea id="booking-notes" rows="3"></textarea>
+
+        <button type="submit" class="button button-primary">
+            Submit Booking
+        </button>
+
+        <p id="booking-feedback" aria-live="polite"></p>
+
+    </form>
+
+</main>
+
+<footer>
+    <p>2026 JANET STATIONERY CENTER</p>
+    <p>Call or WhatsApp: 0748990636</p>
+     <p>NAKAYE JANET GRACE</p><p>2026-B221-12585</p>
+</footer>
+
+</body>
+</html>
