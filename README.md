@@ -1,1 +1,1 @@
-https://janetnakaye-star.github.io/Advert/NAKAYE
+https://janetnakaye-star.github.io/stationery/NAKAYE
