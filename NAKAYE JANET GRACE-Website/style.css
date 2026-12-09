@@ -1,4 +1,3 @@
-
 * {
   box-sizing: border-box;
 }
@@ -51,7 +50,6 @@ header {
   color: rgb(208, 240, 94);
   padding: 5px;
   text-align: center;
-
 }
 .logo-container {
   display: flex;
@@ -60,9 +58,8 @@ header {
   align-items: center;
   margin-right: auto;
   gap: 20px;
-  
 }
-.logo-container img{
+.logo-container img {
   width: 140px;
   height: auto;
   border-radius: 10px;
@@ -93,41 +90,43 @@ nav a:hover {
   max-width: 1000px;
   margin: auto;
 }
-.section h2{
+.section h2 {
   text-align: center;
   font-size: 24px;
   border-radius: 30px;
-  color:#ffffff;
-  padding:20px;
+  color: #ffffff;
+  padding: 20px;
   text-transform: uppercase;
 }
 .section p {
-  background:#fff8e6;
+  background: #fff8e6;
   font-size: 17px;
-  text-align:left;
+  text-align: left;
   padding: 15px;
   color: #333;
 }
-.mm{
+.mm {
   display: flex;
-  gap: 20px;justify-content: center;
+  gap: 20px;
+  justify-content: center;
   margin: 20px;
   flex-wrap: wrap;
 }
-.mm img{
+.mm img {
   width: 320px;
   height: 220px;
   object-fit: cover;
   border-radius: 15px;
   border: 4px solid #ff9900;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
 }
-.mm img:hover{
-  transform:scale(1.05);
+.mm img:hover {
+  transform: scale(1.05);
   border-color: #1a2a6c;
 }
 
-.button, button {
+.button,
+button {
   background: orange;
   color: #172b4d;
   padding: 12px 20px;
@@ -151,7 +150,9 @@ nav a:hover {
   box-shadow: 0 3px 10px #ddd;
 }
 
-input, textarea, select {
+input,
+textarea,
+select {
   display: block;
   width: 100%;
   padding: 12px;
@@ -166,19 +167,128 @@ footer {
   text-align: center;
   padding: 20px;
   margin-top: 40px;
+}
+
+@media (max-width: 800px) {
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  body {
+    margin: 0;
+    width: 100%;
   }
 
+  /* Fixed background attachment can zoom or scroll poorly on mobile browsers. */
+  .about-page,
+  .booking-page,
+  .contact-page,
+  .home-page,
+  .products-page,
+  .register-page {
+    background-attachment: scroll;
+  }
 
-@media(max-width: 650px) {
-  .products {
-    grid-template-columns: 1fr;
+  header {
+    padding: 12px;
+  }
+
+  .logo-container {
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 0;
+  }
+
+  .logo-container img {
+    width: 100px;
+    max-width: 35vw;
+  }
+
+  .logo-container h1,
+  header > h1 {
+    font-size: clamp(1.2rem, 6vw, 1.7rem);
+    margin: 4px 0;
+    overflow-wrap: anywhere;
+  }
+
+  .logo-container p {
+    margin: 0;
+    font-size: 0.95rem;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
   }
 
   nav a {
-    margin: 5px;
+    margin: 2px;
+    padding: 8px 10px;
   }
 
-  .section {
-    padding: 20px;
+  .section,
+  .container {
+    width: 100%;
+    max-width: 100%;
+    padding: 18px;
+  }
+
+  .section h2 {
+    font-size: 1.25rem;
+    padding: 12px 8px;
+  }
+
+  .janet {
+    padding: 48px 16px;
+  }
+
+  .janet h2 {
+    font-size: 1.6rem;
+  }
+
+  .products {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .card {
+    min-width: 0;
+    padding: 16px 10px;
+  }
+
+  .card img {
+    width: min(28vw, 120px);
+    height: auto;
+    max-height: 150px;
+    object-fit: contain;
+    margin: 4px;
+  }
+
+  .mm {
+    margin: 16px 10px;
+    gap: 12px;
+  }
+
+  .mm img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 8 / 5;
+  }
+
+  input,
+  textarea,
+  select,
+  button {
+    max-width: 100%;
+    font-size: 16px;
+  }
+
+  footer {
+    padding: 16px 10px;
+    overflow-wrap: anywhere;
   }
 }
