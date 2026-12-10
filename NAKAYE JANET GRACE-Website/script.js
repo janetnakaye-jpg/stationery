@@ -32,7 +32,7 @@ if (registerForm) {
       ". I am interested in " + interest + ".";
 
     window.open(
-      "https://wa.me/256748990636?text=" +
+      "https://wa.me/256748990639?text=" +
       encodeURIComponent(message),
       "_blank"
     );
@@ -55,7 +55,7 @@ if (contactForm) {
         ". " + message;
 
       window.open(
-        "https://wa.me/256748990636?text=" +
+        "https://wa.me/256748990639?text=" +
         encodeURIComponent(text),
         "_blank"
       );
@@ -89,7 +89,7 @@ if (bookingForm) {
             "\nCollection Date: " + date +
             "\nAdditional Information: " + notes;
 
-        const whatsappNumber = "256748990636";
+        const whatsappNumber = "256748990639";
 
         const whatsappLink =
             "https://wa.me/" + whatsappNumber +
